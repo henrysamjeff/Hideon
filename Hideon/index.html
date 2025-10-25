@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Assistant de Révision</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mon Assistant de Révision</h1>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress" id="progress"></div>
+                </div>
+                <span id="progress-text">0% complété</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="content">
+                <div class="notes-section">
+                    <h2>Mes Notes et Leçons</h2>
+                    <div class="notes-container" id="notes-container">
+                        <!-- Les notes seront chargées dynamiquement -->
+                    </div>
+                </div>
+
+                <div class="interaction-section">
+                    <h2>Interaction avec l'assistant</h2>
+                    <div class="controls">
+                        <button id="read-notes">Lire mes notes</button>
+                        <button id="motivation">Message de motivation</button>
+                        <button id="quiz">Question de révision</button>
+                        <button id="voice-control">Activer la reconnaissance vocale</button>
+                    </div>
+                    <div class="chat-container">
+                        <div class="chat-messages" id="chat-messages"></div>
+                        <div class="chat-input">
+                            <input type="text" id="user-input" placeholder="Tapez votre message ici...">
+                            <button id="send-message">Envoyer</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="robot-container">
+                <div class="robot" id="robot">
+                    <div class="robot-head">
+                        <div class="robot-face">
+                            <div class="robot-eyes">
+                                <div class="eye left-eye"></div>
+                                <div class="eye right-eye"></div>
+                            </div>
+                            <div class="robot-mouth" id="robot-mouth"></div>
+                        </div>
+                    </div>
+                    <div class="robot-body"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="notes.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
